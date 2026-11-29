@@ -382,8 +382,5 @@ def main():
 
 if __name__ == "__main__":
     main()
-    row["Highest_Exchange"],
-            name__ == "__main__":
-    main()
     
     
