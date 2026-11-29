@@ -383,16 +383,7 @@ def main():
 if __name__ == "__main__":
     main()
     row["Highest_Exchange"],
-            row["Lowest_Exchange"],
-            "Spread:", row["Spread_8h_%"], "%"
-        )
-
-    print("\nTotal comparable coins:", len(rows))
-    print("CSV saved:", OUTPUT)
-    print("Scan completed.")
-
-
-if __name__ == "__main__":
+            name__ == "__main__":
     main()
     
     
